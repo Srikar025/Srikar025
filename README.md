@@ -1,8 +1,6 @@
-## Hi there 👋
+# Hi, I'm Srikar 👋
 
-<!--# Hi, I'm Srikar 👋
-
-Full Stack Developer | MERN 
+Full Stack Developer | MERN
 
 ## 🚀 Skills
 - React
@@ -13,28 +11,31 @@ Full Stack Developer | MERN
 - MongoDB
 - Streamlit
 - Python
--java
+- Java
 
 ## 📌 Projects
 
 ### SummerSaas
-An application for participants of a hackathon 
+An application for participants of a hackathon
 
 Tech Stack:
-React, TypeScript, Tailwind, Node.js, Express , MongoDb
+React, TypeScript, Tailwind, Node.js, Express, MongoDB
 
-Live Demo:
+### 🌐 Live Demo
 https://summer-saas.vercel.app/
 
-GitHub Repo:
-https://github.com/Srikar025/SummerSaas.git
+### 💻 GitHub Repo
+https://github.com/Srikar025/SummerSaas
 
-**Srikar025/Srikar025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- DevOps
+- WebSockets
+- PostgreSQL
 
-- 🌱 I’m currently learning Devops , web sockets, Postgres SQL
-- 👯 I’m looking to contribute an an intern or entry level full stack engineer
-- I love to code myself and write backend servers , frontend pages and components 
+## 👯 Looking For
+Internship or Entry-Level Full Stack Engineer roles
 
--->
+## ❤️ About Me
+I love building backend servers, frontend pages, and reusable UI components.
