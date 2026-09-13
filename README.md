@@ -5,18 +5,7 @@ Full Stack Developer | MERN
 - React, TypeScript, Tailwind CSS , Node.js , Express , MongoDB , Python , Streamlit , Python , JAVA
 
 ## 📌 Projects
-### SummerSaas
-An application for participants of a hackathon
 
-Tech Stack:
-React, TypeScript, Tailwind, Node.js, Express, MongoDB
-
-### 🌐 Live Demo
-https://summer-saas.vercel.app/
-use this ID to login = SummerSaas262478
-
-### 💻 GitHub Repo
-https://github.com/Srikar025/SummerSaas
 ---
 
 ## 🌱 Currently Learning
